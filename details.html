@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>LuxeBags - Détails du Sac</title>
+    <link rel="stylesheet" href="details.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">LUXE<span>BAGS</span></div>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="catalogue.html">Collection</a></li>
+            <li><a href="apropos.html">À Propos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="panier.html" class="btn-panier">Panier (<span id="nb-panier">0</span>)</a></li>
+        </ul>
+    </nav>
+
+    <div class="details-container">
+        <div class="image-box" id="cadre-img">
+            <img id="sac-img" src="" alt="Sac">
+        </div>
+
+        <div class="info-box">
+            <span id="sac-marque" class="marque">MARQUE</span>
+            <h1 id="sac-nom">Nom du Sac</h1>
+            <p id="sac-desc">Cuir véritable de haute qualité avec finitions dorées.</p>
+            <div class="prix" id="sac-prix">0 DT</div>
+
+            <div class="option">
+                <label>Choisir la taille :</label>
+                <div class="tailles">
+                    <button class="btn-taille" onclick="changerTaille('Petit (Sghir)', -300, this)">Petit (-300 DT)</button>
+                    <button class="btn-taille active" onclick="changerTaille('Moyen', 0, this)">Moyen (Standard)</button>
+                    <button class="btn-taille" onclick="changerTaille('Grand (Kbir)', 450, this)">Grand (+450 DT)</button>
+                </div>
+            </div>
+
+            <div class="option">
+                <label>Couleur : <strong id="nom-couleur">Noir Classique</strong></label>
+                <div class="couleurs">
+                    <span class="cercle" style="background: #111;" onclick="changerCouleur('Noir Classique', '#111')"></span>
+                    <span class="cercle" style="background: #d2b48c;" onclick="changerCouleur('Beige Sable', '#d2b48c')"></span>
+                    <span class="cercle" style="background: #8b0000;" onclick="changerCouleur('Rouge Bordeaux', '#8b0000')"></span>
+                    <span class="cercle" style="background: #2e5a44;" onclick="changerCouleur('Vert Émeraude', '#2e5a44')"></span>
+                </div>
+            </div>
+
+            <button class="btn-commander" onclick="ajouterAuPanier()">Ajouter au Panier</button>
+        </div>
+    </div>
+
+    <!-- Section des autres sacs (kbar w sghar) -->
+    <section class="similaires">
+        <h2>Découvrez Aussi Nos Autres Modèles (Petits & Grands Formats)</h2>
+        <div class="grid-similaires" id="autres-sacs"></div>
+    </section>
+
+    <script src="details.js"></script>
+</body>
+</html>

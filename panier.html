@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>LuxeBags - Mon Panier</title>
+    <link rel="stylesheet" href="panier.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">LUXE<span>BAGS</span></div>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="catalogue.html">Collection</a></li>
+            <li><a href="apropos.html">À Propos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="panier.html" class="btn-panier">Panier (<span id="nb-panier">0</span>)</a></li>
+        </ul>
+    </nav>
+
+    <div class="panier-container">
+        <h1>Votre Panier</h1>
+        <div id="contenu-panier"></div>
+
+        <div class="total-box" id="zone-total">
+            <h2>Total à payer : <span id="prix-total">0</span> DT</h2>
+            <button class="btn-vider" onclick="viderPanier()">Vider le panier</button>
+            <button class="btn-valider" onclick="validerCommande()">Confirmer la commande</button>
+        </div>
+    </div>
+
+    <script src="panier.js"></script>
+</body>
+</html>

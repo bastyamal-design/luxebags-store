@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>LuxeBags - Collection</title>
+    <link rel="stylesheet" href="catalogue.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">LUXE<span>BAGS</span></div>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="catalogue.html" class="active">Collection</a></li>
+            <li><a href="apropos.html">À Propos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="panier.html" class="btn-panier">Panier (<span id="nb-panier">0</span>)</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <h1>Toute Notre Collection (10 Modèles)</h1>
+
+        <div class="barre-outils">
+            <input type="text" id="recherche" placeholder="Rechercher un sac..." onkeyup="rechercherSac()">
+            <div class="filtres">
+                <button onclick="filtrer('all')">Tous</button>
+                <button onclick="filtrer('Chanel')">Chanel</button>
+                <button onclick="filtrer('Dior')">Dior</button>
+                <button onclick="filtrer('Prada')">Prada</button>
+                <button onclick="filtrer('YSL')">YSL</button>
+                <button onclick="filtrer('Gucci')">Gucci</button>
+                <button onclick="filtrer('Louis Vuitton')">Louis Vuitton</button>
+            </div>
+        </div>
+
+        <div class="grid-sacs" id="liste-sacs"></div>
+    </div>
+
+    <script src="catalogue.js"></script>
+</body>
+</html>

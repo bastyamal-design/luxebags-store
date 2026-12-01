@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>LuxeBags - Contact</title>
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">LUXE<span>BAGS</span></div>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="catalogue.html">Collection</a></li>
+            <li><a href="contact.html" class="active">Contact</a></li>
+        </ul>
+    </nav>
+
+    <div class="contact-box">
+        <h1>Contactez-nous</h1>
+        <p>Une question sur un sac ou une commande ? Écrivez-nous !</p>
+
+        <form id="contact-form">
+            <label>Nom complet :</label>
+            <input type="text" id="nom" placeholder="Votre nom...">
+
+            <label>Email :</label>
+            <input type="email" id="email" placeholder="exemple@email.com">
+
+            <label>Message :</label>
+            <textarea id="message" rows="4" placeholder="Votre message..."></textarea>
+
+            <button type="submit">Envoyer le message</button>
+        </form>
+
+        <p id="resultat"></p>
+    </div>
+
+    <script src="contact.js"></script>
+</body>
+</html>

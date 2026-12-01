@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>LuxeBags - À Propos</title>
+    <link rel="stylesheet" href="apropos.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">LUXE<span>BAGS</span></div>
+        <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="catalogue.html">Collection</a></li>
+            <li><a href="apropos.html" class="active">À Propos</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><a href="panier.html" class="btn-panier">Panier (<span id="nb-panier">0</span>)</a></li>
+        </ul>
+    </nav>
+
+    <div class="about-container">
+        <h1>À Propos de LuxeBags</h1>
+        <p>Fondée en 2026, <strong>LuxeBags</strong> est la boutique de référence dédiée aux amateurs de maroquinerie de luxe. Nous sélectionnons les pièces les plus iconiques des grandes maisons parisiennes et italiennes.</p>
+
+        <h2>Questions Fréquentes (Cliquez pour voir la réponse)</h2>
+        <div class="faq-item" onclick="toggleReponse('rep1')">
+            <h3>1. Vos sacs sont-ils authentiques ?</h3>
+            <p id="rep1" class="reponse">Oui, chaque sac est livré avec son certificat d'authenticité et son numéro de série.</p>
+        </div>
+        <div class="faq-item" onclick="toggleReponse('rep2')">
+            <h3>2. Quels sont les délais de livraison ?</h3>
+            <p id="rep2" class="reponse">La livraison s'effectue sous 24h à 48h partout en Tunisie.</p>
+        </div>
+        <div class="faq-item" onclick="toggleReponse('rep3')">
+            <h3>3. Puis-je changer la taille après commande ?</h3>
+            <p id="rep3" class="reponse">Oui, vous disposez de 7 jours pour échanger entre format Petit, Moyen ou Grand.</p>
+        </div>
+    </div>
+
+    <script src="apropos.js"></script>
+</body>
+</html>
